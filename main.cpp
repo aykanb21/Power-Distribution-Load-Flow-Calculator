@@ -6,84 +6,14 @@
 
 int main(int argc, char* argv[])
 {
-	//Sammelschiene Definition
+	//Energieverteilung Klausur WS25/26
 
-	//Individual Parameter
+		//Sammelschiene Definition
+
+		//Individual Parameter
 	double eta = 0.9;
 	double cosphi = 0.8;
-	// Template:
 	
-	/*VoltageLevel kV_10;
-	kV_10.Init("10kV");
-	kV_10.City();
-	kV_10.City();
-	kV_10.City();
-	kV_10.City();
-	kV_10.City();
-	kV_10.Motor();
-	kV_10.Motor();
-	kV_10.End();
-
-	VoltageLevel kV_20;
-	kV_20.Init("20kV");
-	kV_20.City();
-	kV_20.City();
-	kV_20.City();
-	kV_20.City();
-	kV_20.Motor();
-	kV_20.Motor();
-	kV_20.Gen();
-	kV_20.Gen();
-	kV_20.End();
-
-	VoltageLevel kV_30;
-	kV_30.Init("30kV");
-	kV_30.City();
-	kV_30.City();
-	kV_30.City();
-	kV_30.City();
-	kV_30.Motor();
-	kV_30.Motor();
-	kV_30.Gen();
-	kV_30.Gen();
-	kV_30.End();
-
-	VoltageLevel kV_30O;
-	kV_30O.Init("30kVO");
-	kV_30O.City();
-	kV_30O.City();
-	kV_30O.City();
-	kV_30O.City();
-	kV_30O.Motor();
-	kV_30O.Motor();
-	kV_30O.Gen();
-	kV_30O.Gen();
-	kV_30O.End();
-
-	VoltageLevel kV_110;
-	kV_110.Init("110kV");
-	kV_110.City();
-	kV_110.City();
-	kV_110.City();
-	kV_110.City();
-	kV_110.Motor();
-	kV_110.Motor();
-	kV_110.Gen();
-	kV_110.Gen();
-	kV_110.End();
-
-	VoltageLevel kV_220;
-	kV_220.Init("220kV");
-	kV_220.City();
-	kV_220.City();
-	kV_220.City();
-	kV_220.City();
-	kV_220.Motor();
-	kV_220.Motor();
-	kV_220.Gen();
-	kV_220.Gen();
-	kV_220.End();*/
-
 	VoltageLevel kV_10;
 	kV_10.Init("10kV");
 	kV_10.City("N-Dorf",3,0.58,0,0,"ind");
@@ -135,36 +65,6 @@ int main(int argc, char* argv[])
 	kV_220.End();
 
 	//Connector definitions
-
-	/*Connector TSO;
-	TSO.DefineConnector("TSO","trafo",0);
-
-	Connector TO;
-	TO.DefineConnector("TOst","trafo",0);
-
-	Connector TMitte;
-	TMitte.DefineConnector("T-Mitte=FLM","trafo",0);
-
-	Connector TW;
-	TW.DefineConnector("TWest=KabelN", "trafo", 0);
-
-	Connector TS;
-	TS.DefineConnector("TS", "trafo", 0);
-
-	Connector KabN;
-	KabN.DefineConnector("KabelN","kab",2.9);
-
-	Connector Kab110;
-	Kab110.DefineConnector("Kab110","kab",24);
-
-	Connector KabSW;
-	KabSW.DefineConnector("KabelSW", "kab", 8.3);
-
-	Connector FLM;
-	FLM.DefineConnector("FL-M=T-Mitte","fl",6.7);
-
-	Connector FLS;
-	FLS.DefineConnector("FL-S=T-Sued", "fl",35);*/
 
 	Connector TO;
 	TO.DefineConnector("TO=FL220", "trafo", 0);
